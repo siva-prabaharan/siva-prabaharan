@@ -1,8 +1,13 @@
 ## Hi there 👋
 
 # 💫 About Me:
-Civil Engineering undergraduate at NIT Trichy with a strong interest in Machine Learning, Quantitative Finance, and Financial Markets. I enjoy building data-driven projects, exploring mathematical and statistical models, and solving challenging problems at the intersection of engineering, ML, and finance. Ready to collaborate on large ML projects.
+Civil Engineering undergraduate at NIT Trichy, working across **data analytics, data engineering and supply chain**. I build end-to-end data projects: pipelines that clean and combine raw data, analysis and machine learning that turn it into decisions, and live dashboards that keep themselves up to date.
 
+- 📊 **Data analytics:** forecasting, machine learning, backtesting, dashboards (Power BI, Streamlit)
+- 🛠️ **Data engineering:** SQL on large datasets (Google BigQuery), Python data pipelines, automated data updates
+- 🚚 **Supply chain:** procurement timing, inventory and demand decisions for FMCG
+
+I care about results that hold up when tested honestly.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mathisiva/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prabaharansurendar007@gmail.com) 
